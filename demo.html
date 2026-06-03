@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
+        integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" crossorigin="anonymous" />
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+
+<body>
+    <div class="conatiner-fluid">
+        <div class="d-flex justofy-content-end"></div>
+    </div>
+    <div class="m-3">
+        <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight"
+            aria-controls="offcanvasRight">Menu</button>
+        <div class="offcanvas offcanvas-end bg-dark text-white" tabindex="-1" id="offcanvasRight"
+            aria-labelledby="offcanvasRightLabel">
+            <div class="offcanvas-header d-flex justify-content-between">
+                <h5 class="offcanvas-title" id="offcanvasRightLabel">Offcanvas right</h5>
+                <button type="button" class="bg-dark text-white border-0 fs-1" data-bs-dismiss="offcanvas"
+                    aria-label="Close">&times;</button>
+            </div>
+            <div class="offcanvas-body">
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-decoration-none text-white">Dashboard</a></li>
+                    <li><a href="#" class="text-decoration-none text-white">Users</a></li>
+                    <li><a href="#" class="text-decoration-none text-white">Products</a></li>
+                    <li><a href="#" class="text-decoration-none text-white">Categories</a></li>
+                    <li><a href="#" class="text-decoration-none text-white">Orders</a></li>
+                </ul>
+            </div>
+            <div class="offcanvas-body">
+                <div class="profile-image">
+                    <img src="images/Pp size.jpg" alt="userprofile" class="img-fluid rounded-circle">
+                </div>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-decoration-none text-white">
+                        <strong>Name:</strong>Admin
+                    </a></li>
+                    <li><a href="#" class="text-decoration-none text-white">
+                        <strong>Email:</strong>admin@gmail.com
+                    </a></li>
+                    <li><a href="#" class="btn btn-outline-danger">Logout</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+    <div class="container-fluid">
+        <h2 class="text-center text-muted">Admin Dashboard</h2>
+        <div class="row d-flex">
+            <div class="col-md-6 col-lg-4 mb-4">
+                <a href="#" class="text-decoration-none">
+                    <div class="card shadow border-0 py-2 bg-white">
+                        <div class="card-body">
+                            <div class="row align-items-center no-gutters">
+                                <div class="col me-2">
+                                    <div class="text-uppercase text-center text-white fw-bold">
+                                        <span>Total Orders</span>
+                                    </div>
+                                    <div class="text-success text-center fw-bold">
+                                        <span>Delivered: 0</span>
+                                    </div>
+                                    <div class="text-center">
+
+
+                                    </div>
+
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-md-6 col-lg-4 mb-4">
+                <a href="#" class="text-decoration-none">
+                    <div class="card shadow border-0 py-2 bg-danger">
+                        <div class="card-body">
+                            <div class="row align-items-center no-gutters">
+                                <div class="col me-2">
+                                    <div class="text-uppercase text-center text-white fw-bold">
+                                        <span>Total Users</span>
+                                    </div>
+                                    <div class="text-success text-center fw-bold">
+                                        <span>Delivered: 0</span>
+                                    </div>
+                                    <div class="text-center">
+                                        <i class="fab fa-first-order-alt text-success fs-1 fa-spin"></i>
+
+                                    </div>
+
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-6 col-lg-4 mb-4">
+                <a href="#" class="text-decoration-none">
+                    <div class="card shadow border-0 py-2 bg-warning">
+                        <div class="card-body">
+                            <div class="row align-items-center no-gutters">
+                                <div class="col me-2">
+                                    <div class="text-uppercase text-center text-white fw-bold">
+                                        <span>Total Categories</span>
+                                    </div>
+                                    <div class="text-success text-center fw-bold">
+                                        <span>Delivered: 0</span>
+                                    </div>
+                                    <div class="text-center">
+                                        <i class="fab fa-first-order-alt text-success fs-1 fa-spin"></i>
+
+                                    </div>
+
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
